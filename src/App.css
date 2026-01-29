@@ -1,0 +1,85 @@
+ /* 1. Todo */
+.done { text-decoration: line-through; }
+
+
+/* Common */
+.box { padding: 16px; margin: 10px; border: 1px solid #ccc; }
+
+
+/* 5. Theme */
+.dark { background: #222; color: #fff; }
+.light { background: #fff; color: #000; }
+
+
+/* 6. Modal */
+.modal { position: fixed; inset: 0; background: rgba(0,0,0,.5); }
+.modal-box { background: white; padding: 20px; margin: 100px auto; width: 200px; }
+
+
+/* 10. Star */
+.star { cursor: pointer; font-size: 24px; }
+.active { color: gold; }
+
+/* Common */
+.box { padding: 16px; margin: 10px; border: 1px solid #ccc; }
+
+
+/* 17. Notification */
+.alert { background: lightgreen; padding: 10px; }
+
+
+/* 16. Input */
+.error { color: red; }
+
+
+/* 20. Sidebar */
+.layout { display: flex; }
+.sidebar { width: 200px; background: #ddd; }
+.collapsed { width: 60px; }
+
+/* box */
+.box { padding:16px; margin:10px; border:1px solid #ccc; }
+
+/* Dashboard cards */
+.card { padding:10px; border:1px solid #aaa; margin:5px; display:inline-block; }
+
+/* Toggle Switch */
+.switch { position: relative; display:inline-block; width:40px; height:20px; }
+.switch input { display:none; }
+.slider { position:absolute; cursor:pointer; top:0; left:0; right:0; bottom:0; background:#ccc; transition:.4s; border-radius:20px; }
+input:checked + .slider { background:#2196F3; }
+.slider:before { position:absolute; content:""; height:16px; width:16px; left:2px; bottom:2px; background:white; transition:.4s; border-radius:50%; }
+input:checked + .slider:before { transform:translateX(20px); }
+
+/* spinner for loader */
+.spinner {
+  border:4px solid #f3f3f3;
+  border-top:4px solid #3498db;
+  border-radius:50%;
+  width:24px;
+  height:24px;
+  animation:spin 1s linear infinite;
+}
+@keyframes spin { 100% { transform:rotate(360deg); } }
+
+/* box already defined for spacing */
+.box { padding:16px; margin:10px; border:1px solid #ccc; }
+
+/* Navbar ul */
+ul { list-style:none; padding:0; margin:0; }
+ul li { padding:5px 0; }
+
+/* modal */
+.modal {
+  position:fixed;
+  top:50%;
+  left:50%;
+  transform:translate(-50%, -50%);
+  background:white;
+  border:1px solid #ccc;
+  padding:20px;
+  z-index:1000;
+}
+
+/* box already defined */
+.box { padding:16px; margin:10px; border:1px solid #ccc; }
